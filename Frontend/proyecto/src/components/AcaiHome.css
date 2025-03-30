@@ -1,0 +1,49 @@
+/* Reducir el ancho del navbar */
+.navbar-custom {
+  padding: 0.5rem 0; /* Reducir el padding del navbar */
+}
+
+.navbar {
+  padding: 0.5rem 0; /* Ajustar el padding de la barra */
+}
+
+.navbar-brand {
+  display: flex;
+  align-items: center; /* Centrar logo y texto */
+}
+
+.navbar-brand .logo {
+  max-width: 120px; /* Ajustar el tamaño del logo */
+  height: auto;
+}
+
+/* Usar container para limitar el ancho dentro del navbar */
+.container-fluid {
+  max-width: 1200px; /* Limitar el ancho máximo */
+  margin: 0 auto; /* Centrar la barra */
+}
+
+/* Menú de navegación */
+.navbar-nav {
+  font-size: 1rem;
+}
+
+.navbar-nav .nav-item .nav-link {
+  padding: 0.5rem 1rem;
+  font-size: 1.1rem;
+}
+
+.price {
+  font-weight: bold;
+  font-size: 1.2rem;
+  color: #d32f2f;
+}
+
+/* Sección de contenido */
+.container {
+  padding: 2rem;
+}
+
+.text-purple {
+  color: #6a1b9a;
+}
