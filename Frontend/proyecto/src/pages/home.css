@@ -1,0 +1,124 @@
+/* ===== Layout principal (productos + carrito) ===== */
+.mainWrapper {
+  display: flex;
+  gap: 2rem;
+  align-items: flex-start;
+}
+
+.productsWrapper {
+  flex: 1;
+  min-width: 0;
+}
+
+/* carrito */
+.cartBox {
+  width: 340px;
+  max-height: 80vh;
+  overflow: auto;
+  position: sticky;
+  top: 16px;
+  padding: 16px;
+  border-radius: 18px;
+  background: rgba(255,255,255,.78);
+  border: 1px solid rgba(17,24,39,.10);
+  box-shadow: 0 10px 24px rgba(0,0,0,.06);
+  backdrop-filter: blur(8px);
+}
+
+.cart__list {
+  list-style: none;
+  padding: 0;
+  margin: 12px 0 0;
+  display: grid;
+  gap: 10px;
+}
+
+.cart__item {
+  display: grid;
+  grid-template-columns: 1fr auto auto;
+  gap: 10px;
+  align-items: center;
+  padding: 10px 0;
+  border-top: 1px solid rgba(17,24,39,.08);
+}
+
+.cart__item:first-child {
+  border-top: 0;
+}
+
+.cart__name {
+  min-width: 0;
+  overflow-wrap: anywhere;
+  font-weight: 700;
+  color: #111827;
+}
+
+.cart__qty {
+  white-space: nowrap;
+}
+
+.cart__price {
+  white-space: nowrap;
+  font-weight: 800;
+  color: #111827;
+}
+
+.cart__bottom {
+  margin-top: 14px;
+  display: grid;
+  gap: 10px;
+}
+
+.cart__actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.total {
+  font-weight: 900;
+  color: #111827;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 980px) {
+  .mainWrapper {
+    flex-direction: column;
+  }
+
+  .cartBox {
+    width: 100%;
+    position: static;
+    max-height: none;
+  }
+}
+
+/* ===== Mobile fino (se ve mejor) ===== */
+@media (max-width: 520px) {
+  .mainWrapper {
+    gap: 1rem;
+  }
+
+  .cart__item {
+    grid-template-columns: 1fr auto;
+    grid-template-areas:
+      "name qty"
+      "price price";
+    align-items: start;
+  }
+
+  .cart__name { grid-area: name; }
+  .cart__qty { grid-area: qty; text-align: right; }
+  .cart__price { grid-area: price; }
+
+  .cart__actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .cart__actions .btn {
+    width: 100%;
+  }
+}

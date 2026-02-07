@@ -1,10 +1,14 @@
+/* ==========================
+   Estilos base
+========================== */
+
 /* Reducir el ancho del navbar */
 .navbar-custom {
-  padding: 0.5rem 0; /* Reducir el padding del navbar */
+  padding: 0.5rem 0;
 }
 
 .navbar {
-  padding: 0.5rem 0; /* Ajustar el padding de la barra */
+  padding: 0.5rem 0;
 }
 
 .navbar-brand {
@@ -13,14 +17,14 @@
 }
 
 .navbar-brand .logo {
-  max-width: 120px; /* Ajustar el tamaño del logo */
+  max-width: 120px;
   height: auto;
 }
 
-/* Usar container para limitar el ancho dentro del navbar */
+/* Limitar ancho del contenedor */
 .container-fluid {
-  max-width: 1200px; /* Limitar el ancho máximo */
-  margin: 0 auto; /* Centrar la barra */
+  max-width: 1200px;
+  margin: 0 auto;
 }
 
 /* Menú de navegación */
@@ -39,11 +43,66 @@
   color: #d32f2f;
 }
 
-/* Sección de contenido */
+/* Contenido */
 .container {
   padding: 2rem;
 }
 
 .text-purple {
   color: #6a1b9a;
+}
+
+/* ==========================
+   Media queries responsive
+========================== */
+
+/* Tablets y pantallas medianas (768px o menos) */
+@media (max-width: 768px) {
+  .navbar-brand .logo {
+    max-width: 100px; /* logo más pequeño */
+  }
+
+  .navbar-nav .nav-item .nav-link {
+    padding: 0.4rem 0.8rem;
+    font-size: 1rem; /* texto un poco más pequeño */
+  }
+
+  .container {
+    padding: 1.5rem; /* menos padding en contenido */
+  }
+}
+
+/* Móviles pequeños (480px o menos) */
+@media (max-width: 480px) {
+  .navbar-custom {
+    padding: 0.3rem 0; /* navbar más compacto */
+  }
+
+  .navbar-brand {
+    flex-direction: column; /* logo y texto apilados */
+    align-items: flex-start;
+  }
+
+  .navbar-brand .logo {
+    max-width: 80px;
+    margin-bottom: 0.3rem;
+  }
+
+  .navbar-nav {
+    flex-direction: column; /* menú vertical */
+    font-size: 0.9rem;
+  }
+
+  .navbar-nav .nav-item .nav-link {
+    padding: 0.3rem 0.5rem;
+    font-size: 1rem;
+  }
+
+  .container {
+    padding: 1rem; /* menos padding en móviles */
+  }
+
+  .price {
+    font-size: 1rem; /* ajustar tamaño precio */
+  }
 }

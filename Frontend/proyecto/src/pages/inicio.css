@@ -1,0 +1,372 @@
+/* =========================
+   BASE
+========================= */
+.in-home{
+  width: 100%;
+  color: var(--text);
+}
+
+.in-container{
+  width: min(1100px, 92vw);
+  margin: 0 auto;
+}
+
+/* =========================
+   HERO (OSCURA)
+========================= */
+.in-hero{
+  position: relative;
+  padding: 64px 0;
+  overflow: hidden;
+}
+
+/* fondo del hero */
+.in-hero-bg{
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(900px 520px at 15% 10%, rgba(176,44,255,0.32), transparent 62%),
+    radial-gradient(900px 520px at 85% 0%, rgba(255,60,166,0.24), transparent 58%),
+    linear-gradient(120deg, rgba(18,7,28,0.96), rgba(8,4,14,0.96));
+  z-index: 0;
+}
+
+.in-hero-inner{
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 44px;
+  align-items: center;
+}
+
+.in-hero-left{
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+/* ✅ Logo del hero (pequeño, no gigante) */
+.in-logo{
+  width: 56px;
+  height: 56px;
+  border-radius: 16px;
+  background: rgba(255,255,255,0.95);
+  padding: 7px;
+  object-fit: contain;
+  box-shadow: 0 18px 46px rgba(0,0,0,0.35);
+}
+
+/* Tipos hero */
+.in-title{
+  margin: 0;
+  font-size: 52px;
+  line-height: 1.05;
+  font-weight: 900;
+  color: #fff;
+  letter-spacing: -0.6px;
+}
+
+.in-subtitle{
+  margin: 0;
+  max-width: 54ch;
+  font-size: 16px;
+  line-height: 1.65;
+  color: rgba(255,255,255,0.82);
+}
+
+/* CTA */
+.in-cta{
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 6px;
+}
+
+.in-btn{
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 18px;
+  border-radius: 16px;
+  font-weight: 800;
+  text-decoration: none;
+  border: 1px solid rgba(255,255,255,0.22);
+  background: rgba(255,255,255,0.10);
+  color: #fff;
+  transition: transform .08s ease, filter .2s ease, background .2s ease;
+}
+
+.in-btn:active{ transform: scale(0.98); }
+
+.in-btn-primary{
+  border: none;
+  background: linear-gradient(135deg, var(--primary), var(--primary2));
+}
+
+.in-btn-ghost{
+  background: rgba(255,255,255,0.06);
+}
+
+.in-btn:hover{
+  filter: brightness(1.06);
+}
+
+/* Pills hero */
+.in-highlights{
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 10px;
+}
+
+.in-pill{
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 12px;
+  border-radius: 999px;
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.16);
+  color: rgba(255,255,255,0.84);
+  font-weight: 700;
+  font-size: 13px;
+}
+
+/* Imagen hero */
+.in-hero-right{
+  display: flex;
+  justify-content: flex-end;
+}
+
+.in-hero-img{
+  width: 100%;
+  max-width: 520px;
+  height: 520px;
+  border-radius: 32px;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+  box-shadow: 0 26px 80px rgba(0,0,0,0.55);
+  border: 1px solid rgba(255,255,255,0.12);
+}
+
+
+/* =========================
+   SECCIONES CLARAS
+========================= */
+.in-section{
+  padding: 78px 0;
+  background: transparent;
+  color: var(--text); /* ✅ texto oscuro en secciones claras */
+}
+
+.in-section-soft{
+  background: linear-gradient(
+    180deg,
+    rgba(162,76,255,0.06),
+    rgba(255,60,166,0.04)
+  );
+}
+
+.in-h2{
+  margin: 0 0 10px;
+  font-size: 40px;
+  line-height: 1.15;
+  font-weight: 900;
+  color: var(--text);
+}
+
+.in-p{
+  margin: 0 0 28px;
+  color: var(--muted);
+  font-size: 16px;
+  line-height: 1.65;
+  max-width: 70ch;
+}
+
+/* =========================
+   GRIDS
+========================= */
+.in-grid3{
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0,1fr));
+  gap: 22px;
+}
+
+.in-grid2{
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 26px;
+  align-items: center;
+}
+
+/* =========================
+   CARDS (ESTILOS)
+========================= */
+.in-card{
+  border-radius: 26px;
+  overflow: hidden;
+  background: rgba(255,255,255,0.72);
+  border: 1px solid var(--border);
+  box-shadow: 0 18px 50px rgba(35,10,60,0.12);
+  transition: transform .18s ease, box-shadow .18s ease;
+}
+
+.in-card:hover{
+  transform: translateY(-6px);
+  box-shadow: 0 26px 60px rgba(35,10,60,0.18);
+}
+
+.in-card img{
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+  display: block;
+}
+
+.in-card-body{
+  padding: 18px 18px 16px;
+}
+
+.in-card-body h3{
+  margin: 0 0 8px;
+  font-size: 20px;
+  font-weight: 900;
+  color: var(--text);
+}
+
+.in-card-body p{
+  margin: 0 0 12px;
+  color: var(--muted);
+  line-height: 1.55;
+}
+
+.in-link{
+  text-decoration: none;
+  font-weight: 800;
+  color: #3b1d55;
+}
+
+.in-link:hover{
+  text-decoration: underline;
+}
+
+/* =========================
+   IMAGENES LATERALES
+========================= */
+.in-side{
+  border-radius: 28px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  background: rgba(255,255,255,0.55);
+  box-shadow: 0 18px 50px rgba(35,10,60,0.10);
+}
+
+.in-side img{
+  width: 100%;
+  height: 420px;
+  object-fit: cover;
+  display: block;
+}
+
+/* =========================
+   FEATURES (LISTA)
+========================= */
+.in-features{
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-top: 18px;
+}
+
+.in-feature{
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.in-dot{
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  margin-top: 8px;
+  background: linear-gradient(135deg, var(--primary), var(--primary2));
+  flex: 0 0 10px;
+}
+
+.in-feature p{
+  margin: 0;
+  color: rgba(42,20,58,0.78);
+  line-height: 1.6;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 900px){
+  .in-hero-inner{
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .in-title{
+    font-size: 40px;
+  }
+
+  .in-hero-right{
+    justify-content: flex-start;
+  }
+
+  .in-hero-img{
+    max-width: 100%;
+    height: 360px;
+  }
+
+  .in-grid3{
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .in-grid2{
+    grid-template-columns: 1fr;
+  }
+
+  .in-side img{
+    height: 320px;
+  }
+}
+
+@media (max-width: 560px){
+  .in-hero{
+    padding: 46px 0;
+  }
+
+  .in-title{
+    font-size: 32px;
+  }
+
+  .in-grid3{
+    grid-template-columns: 1fr;
+  }
+
+  .in-section{
+    padding: 56px 0;
+  }
+
+  .in-card img{
+    height: 220px;
+  }
+}
+@media (max-width: 720px){
+  .in-hero-right{
+    width: 100%;
+  }
+
+  .in-hero-img{
+    max-width: 100%;
+    height: 300px;              /* ✅ altura bonita en móvil */
+    border-radius: 26px;
+    object-fit: cover;          /* ✅ rellena bien */
+    object-position: center;    /* ✅ centrada */
+  }
+}

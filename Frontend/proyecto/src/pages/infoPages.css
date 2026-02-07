@@ -1,0 +1,525 @@
+/* ===========================================
+   INFO PAGES (lp-*) – Contacto / FAQ / Privacidad / About / Blog
+   Bonito + responsive (FIX)
+   =========================================== */
+
+.lp-wrap{
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 44px 18px;
+}
+
+/* Header */
+.lp-header{
+  margin-bottom: 22px;
+}
+
+.lp-header h1{
+  margin: 0 0 10px;
+  font-size: clamp(28px, 3.5vw, 42px);
+  font-weight: 900;
+  color: #2a143a;
+  letter-spacing: -0.02em;
+}
+
+.lp-header p{
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.6;
+  color: rgba(42,20,58,0.62);
+  max-width: 820px;
+}
+
+/* Card base (IMPORTANTE: ya NO es grid por defecto) */
+.lp-card{
+  background: rgba(255,255,255,0.84);
+  border: 1px solid rgba(120,60,160,0.18);
+  border-radius: 22px;
+  padding: 22px;
+  box-shadow: 0 14px 40px rgba(35, 10, 60, 0.16);
+  display: block;
+}
+
+/* Helpers */
+.lp-muted{
+  color: rgba(42,20,58,0.62);
+  font-weight: 700;
+}
+
+.lp-divider{
+  height: 1px;
+  background: rgba(120,60,160,0.18);
+  margin: 16px 0;
+}
+
+.lp-actions{
+  display: flex;
+  gap: 12px;
+  margin-top: 16px;
+  flex-wrap: wrap;
+}
+
+.lp-title{
+  margin: 0 0 12px;
+  font-size: 24px;
+  font-weight: 900;
+  color: #2a143a;
+}
+
+/* ===========================================
+   CONTACTO (tu layout actual pero SCOPED)
+   Usa: <section className="lp-card lp-contact">
+   =========================================== */
+
+.lp-card.lp-contact{
+  display: grid;
+  grid-template-columns: 1.4fr 0.9fr;
+  gap: 26px;
+  align-items: start;
+}
+
+.lp-form{
+  display: grid;
+  gap: 14px;
+}
+
+.lp-form label{
+  display: grid;
+  gap: 8px;
+  font-weight: 900;
+  font-size: 12px;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: rgba(42,20,58,0.62);
+}
+
+.lp-form input,
+.lp-form textarea{
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 14px;
+  border: 1px solid rgba(120,60,160,0.18);
+  background: #fff;
+  font-size: 16px;
+  color: #2a143a;
+  outline: none;
+}
+
+.lp-form input:focus,
+.lp-form textarea:focus{
+  border-color: #a24cff;
+  box-shadow: 0 0 0 4px rgba(162,76,255,0.14);
+}
+
+.lp-btn{
+  border: none;
+  border-radius: 14px;
+  padding: 14px 16px;
+  font-weight: 900;
+  cursor: pointer;
+  color: #fff;
+  background: linear-gradient(135deg, #a24cff, #ff3ca6);
+  justify-self: start;
+}
+
+.lp-ok{
+  margin: 6px 0 0;
+  font-weight: 900;
+  color: #2a143a;
+}
+
+.lp-aside{
+  border-left: 1px solid rgba(120,60,160,0.18);
+  padding-left: 20px;
+  color: rgba(42,20,58,0.70);
+}
+
+.lp-aside h3{
+  margin: 0 0 10px;
+  color: #2a143a;
+}
+
+/* ===========================================
+   FAQ
+   =========================================== */
+
+.lp-card.lp-faq{
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.lp-faq-item{
+  width: 100%;
+  text-align: left;
+  border: 1px solid rgba(120,60,160,0.18);
+  border-radius: 16px;
+  padding: 16px;
+  background: rgba(255,255,255,0.72);
+  cursor: pointer;
+  transition: transform .15s ease, box-shadow .15s ease, background .15s ease;
+}
+
+.lp-faq-item:hover{
+  transform: translateY(-2px);
+  box-shadow: 0 14px 34px rgba(35,10,60,0.12);
+  background: rgba(255,255,255,0.84);
+}
+
+.lp-faq-q{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  font-weight: 900;
+  color: #2a143a;
+}
+
+.lp-faq-plus{
+  width: 34px;
+  height: 34px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(162,76,255,0.16);
+  color: #a24cff;
+  font-size: 20px;
+  font-weight: 900;
+  flex-shrink: 0;
+}
+
+.lp-faq-a{
+  margin-top: 10px;
+  color: rgba(42,20,58,0.62);
+  line-height: 1.65;
+}
+
+/* ===========================================
+   PRIVACIDAD
+   =========================================== */
+
+.lp-card.lp-legal{
+  display: block;
+}
+
+.lp-legal h2{
+  margin: 22px 0 10px;
+  font-size: 20px;
+  color: #2a143a;
+}
+
+.lp-legal p,
+.lp-legal li{
+  color: rgba(42,20,58,0.62);
+  line-height: 1.75;
+}
+
+.lp-legal ul{
+  margin: 10px 0 0 18px;
+}
+
+/* ===========================================
+   QUIÉNES SOMOS (lp-about) – responsive real
+   =========================================== */
+
+.lp-card.lp-about{
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 26px;
+  align-items: center;
+}
+
+.lp-card.lp-about.lp-about--reverse{
+  grid-template-columns: 0.95fr 1.05fr;
+}
+
+.lp-about__text p{
+  color: rgba(42,20,58,0.75);
+  line-height: 1.65;
+  font-weight: 650;
+  margin: 0 0 14px;
+}
+
+.lp-about__list{
+  list-style: none;
+  padding: 0;
+  margin: 10px 0 0;
+  display: grid;
+  gap: 10px;
+}
+
+.lp-about__list li{
+  color: rgba(42,20,58,0.78);
+  font-weight: 650;
+}
+
+.lp-note{
+  margin-top: 14px;
+  padding: 12px 14px;
+  border-radius: 16px;
+  background: rgba(162,76,255,0.08);
+  border: 1px solid rgba(120,60,160,0.14);
+  color: rgba(42,20,58,0.70);
+  font-weight: 800;
+}
+
+.lp-about__visual{
+  position: sticky;
+  top: 120px;
+  display: grid;
+  justify-items: center;
+  gap: 10px;
+}
+
+.lp-about__bowl{
+  width: min(320px, 100%);
+  aspect-ratio: 1 / 1;
+  border-radius: 999px;
+  object-fit: cover;               /* ✅ arregla tu JPG */
+  box-shadow: 0 18px 50px rgba(35, 10, 60, 0.18);
+  will-change: transform;
+}
+
+.lp-about__image img{
+  width: 100%;
+  max-height: 420px;
+  object-fit: cover;
+  border-radius: 22px;
+  box-shadow: 0 18px 50px rgba(35, 10, 60, 0.18);
+}
+
+.lp-about__hint{
+  margin: 0;
+  font-size: 13px;
+}
+
+/* ===========================================
+   BLOG (lp-blog-*) – responsive real
+   =========================================== */
+
+.lp-tag{
+  display: inline-flex;
+  align-items: center;
+  padding: 6px 10px;
+  border-radius: 999px;
+  background: rgba(162,76,255,0.14);
+  border: 1px solid rgba(120,60,160,0.16);
+  color: #2a143a;
+  font-weight: 900;
+  font-size: 12px;
+}
+
+.lp-card.lp-blog-hero{
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 18px;
+  align-items: center;
+  margin-bottom: 18px;
+}
+
+.lp-blog-hero__img img{
+  width: 100%;
+  height: clamp(180px, 22vw, 260px);
+  object-fit: cover;
+  border-radius: 18px;
+  box-shadow: 0 18px 50px rgba(35, 10, 60, 0.14);
+}
+
+.lp-blog-hero__text h2{
+  margin: 0 0 10px;
+  font-size: 22px;
+  color: #2a143a;
+}
+
+.lp-blog-hero__text p{
+  margin: 0;
+  color: rgba(42,20,58,0.70);
+  line-height: 1.6;
+  font-weight: 650;
+}
+
+/* grid principal */
+.lp-blog-grid{
+  display: grid;
+  grid-template-columns: 0.95fr 1.05fr;
+  gap: 18px;
+  align-items: start;
+}
+
+/* lista */
+.lp-card.lp-blog-list{
+  padding: 18px;
+}
+
+.lp-blog-items{
+  display: grid;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.lp-blog-item{
+  width: 100%;
+  text-align: left;
+  border: 1px solid rgba(120,60,160,0.18);
+  border-radius: 18px;
+  padding: 12px;
+  background: rgba(255,255,255,0.72);
+  cursor: pointer;
+  display: grid;
+  grid-template-columns: 72px 1fr;
+  gap: 12px;
+  transition: transform .15s ease, box-shadow .15s ease, background .15s ease;
+}
+
+.lp-blog-item:hover{
+  transform: translateY(-2px);
+  box-shadow: 0 18px 50px rgba(35,10,60,0.12);
+  background: rgba(255,255,255,0.88);
+}
+
+.lp-blog-item.is-active{
+  border-color: rgba(162,76,255,0.45);
+  box-shadow: 0 18px 60px rgba(162,76,255,0.14);
+}
+
+.lp-blog-item__thumb img{
+  width: 72px;
+  height: 72px;
+  border-radius: 16px;
+  object-fit: cover;
+}
+
+.lp-blog-item__meta{
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  margin-bottom: 6px;
+}
+
+.lp-blog-item__title{
+  font-weight: 900;
+  color: #2a143a;
+  margin-bottom: 6px;
+  line-height: 1.2;
+}
+
+.lp-blog-item__desc{
+  color: rgba(42,20,58,0.62);
+  line-height: 1.4;
+  font-weight: 650;
+  font-size: 13px;
+}
+
+/* lectura */
+.lp-blog-read__title{
+  margin: 10px 0 6px;
+  color: #2a143a;
+  font-size: clamp(22px, 2.2vw, 28px);
+  letter-spacing: -0.02em;
+}
+
+.lp-blog-read__summary{
+  margin: 0;
+  color: rgba(42,20,58,0.70);
+  line-height: 1.6;
+  font-weight: 650;
+}
+
+.lp-blog-read__img img{
+  width: 100%;
+  height: clamp(180px, 22vw, 260px);
+  object-fit: cover;
+  border-radius: 18px;
+  margin: 16px 0 6px;
+  box-shadow: 0 18px 50px rgba(35, 10, 60, 0.14);
+}
+
+.lp-blog-read__body p{
+  margin: 0 0 14px;
+  color: rgba(42,20,58,0.75);
+  line-height: 1.7;
+  font-weight: 650;
+}
+
+.lp-blog-read__cta{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.lp-blog-read__cta h3{
+  margin: 0 0 4px;
+  color: #2a143a;
+}
+
+/* ===========================================
+   RESPONSIVE
+   =========================================== */
+@media (max-width: 900px){
+  .lp-wrap{ padding: 32px 14px; }
+  .lp-card{ padding: 18px; }
+
+  /* Contacto: apilar */
+  .lp-card.lp-contact{
+    grid-template-columns: 1fr;
+  }
+  .lp-aside{
+    border-left: none;
+    padding-left: 0;
+    border-top: 1px solid rgba(120,60,160,0.18);
+    padding-top: 16px;
+  }
+
+  /* About: apilar + quitar sticky */
+  .lp-card.lp-about,
+  .lp-card.lp-about.lp-about--reverse{
+    grid-template-columns: 1fr;
+  }
+  .lp-about__visual{
+    position: relative;
+    top: auto;
+  }
+
+  /* Blog: apilar */
+  .lp-card.lp-blog-hero{
+    grid-template-columns: 1fr;
+  }
+  .lp-blog-grid{
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 420px){
+  .lp-blog-item{
+    grid-template-columns: 64px 1fr;
+  }
+  .lp-blog-item__thumb img{
+    width: 64px;
+    height: 64px;
+  }
+}
+/* FORCE ABOUT (por si algún CSS viejo está pisando) */
+.lp-card.lp-about{
+  display: grid !important;
+  grid-template-columns: 1.05fr 0.95fr !important;
+  gap: 26px !important;
+  align-items: center !important;
+}
+
+.lp-card.lp-about.lp-about--reverse{
+  grid-template-columns: 0.95fr 1.05fr !important;
+}
+
+@media (max-width: 900px){
+  .lp-card.lp-about,
+  .lp-card.lp-about.lp-about--reverse{
+    grid-template-columns: 1fr !important;
+  }
+  .lp-about__visual{
+    position: relative !important;
+    top: auto !important;
+  }
+}
